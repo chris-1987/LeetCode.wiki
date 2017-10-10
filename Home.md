@@ -3,3 +3,4 @@
 3. number of unique binary trees of a fixed size: https://leetcode.com/problems/unique-binary-search-trees/
 4. valid binary search tree: dp, https://leetcode.com/problems/validate-binary-search-tree/description/
 5. remove duplicates in a sorted list (follow up): https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/description/
+6. construct binary tree from preorder and inorder traversal (recursion solution is simple): https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
