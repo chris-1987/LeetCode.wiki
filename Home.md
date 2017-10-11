@@ -5,3 +5,4 @@
 5. remove duplicates in a sorted list (follow up): https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/description/
 6. construct binary tree from preorder and inorder traversal (recursion solution is simple): https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
 7. permutation sequence (DPS): https://leetcode.com/problems/permutation-sequence/description/
+8. convert sorted list to balanced binary search tree (fast and slow pointers): https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/
