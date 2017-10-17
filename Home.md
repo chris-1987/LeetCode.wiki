@@ -6,3 +6,4 @@
 6. construct binary tree from preorder and inorder traversal (recursion solution is simple): https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
 7. permutation sequence (DPS): https://leetcode.com/problems/permutation-sequence/description/
 8. convert sorted list to balanced binary search tree (fast and slow pointers): https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/
+9. flatten binary tree to linked list (non-recursive version): https://leetcode.com/problems/flatten-binary-tree-to-linked-list/discuss/
