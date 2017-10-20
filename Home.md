@@ -12,3 +12,4 @@
 12. 3sum closest (three pointers, O(n^2)): https://leetcode.com/problems/3sum-closest
 13. best time to buy and sell stocks III (DP in O(n) time and space): https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/discuss/
 14. single number (O(n) time and O(1) space, general solution): https://discuss.leetcode.com/topic/11877/detailed-explanation-and-generalization-of-the-bitwise-operation-method-for-single-numbers
+15. preorder traversal in binary tree (non-recursive solution): https://leetcode.com/problems/binary-tree-preorder-traversal/description/
