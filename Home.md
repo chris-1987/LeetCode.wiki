@@ -11,3 +11,4 @@
 11. populate right pointers in each node II using O(1) space (follow-up for 10, similar idea): https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/description/
 12. 3sum closest (three pointers, O(n^2)): https://leetcode.com/problems/3sum-closest
 13. best time to buy and sell stocks III (DP in O(n) time and space): https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/discuss/
+14. find the only single number in a sequence(O(n) time and O(1) space): https://leetcode.com/problems/single-number/description/
